@@ -4,6 +4,10 @@
 
 **Live demo:** https://main.d3ptany6mlf6dh.amplifyapp.com
 
+**Demo video (2:32):** https://youtu.be/DigjPbZYIaI
+
+**Blog post, how it was built with Kiro:** https://dev.to/dario_chaguancallo_7f67b7/how-i-built-a-vampire-crypt-for-my-bank-statement-with-kiro-and-my-own-bank-broke-it-twice-47gc
+
 Built for the Kiroween hackathon.
 
 ![Home screen: upload a bank statement](docs/screenshots/01-home.png)
